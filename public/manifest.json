@@ -1,0 +1,17 @@
+{
+  "name": "SAIPRATAP AI INNOVATION",
+  "short_name": "SAIPRATAP AI",
+  "description": "Free AI Engineering, Automation, Full-Stack & Communication Academy",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080E1E",
+  "theme_color": "#7C3AED",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
